@@ -31,8 +31,8 @@ A segment whose data is missing is left out, so the line never comes out blank.
 ## Install
 
 ```bash
-git clone <this-repo-url> ~/Work/claude-statusline
-cd ~/Work/claude-statusline
+git clone https://github.com/AayushManShrestha/claude-statusline.git
+cd claude-statusline
 ./install.sh          # copy into ~/.claude
 ./install.sh --link   # or symlink, so `git pull` updates it in place
 ```
